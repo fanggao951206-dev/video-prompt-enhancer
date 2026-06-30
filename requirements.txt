@@ -1,0 +1,5 @@
+# Python 依赖
+# 无需额外依赖，使用 Python 标准库即可运行核心功能
+# 如需使用 LLM 进行智能解析，可安装 openai 或其他 LLM SDK
+
+openai>=1.0.0  # 可选：用于 LLM 智能解析
